@@ -38,7 +38,7 @@ Static site for the CalorieVision app. Contains:
 
 ## Customization
 
-- Replace placeholders in `privacy.html`: `[insert date]`, `[your-email]` (EN) and `[укажите дату]`, `[ваш email]` (RU).
+- Replace placeholders in `privacy.html`: `[30 September 2025]`, `[ilnurmadiarov27@gmail.com]` (EN) and `[30 сентября 2025]`, `[ilnurmadiarov27@gmail.com]` (RU).
 - Update support email in `support.html` if needed.
 - Swap `logo-apple.png` / `favicon.png` for your own branding if you’d like.
 - Edit texts freely — it’s a static site, no build step needed.
